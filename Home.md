@@ -1,4 +1,4 @@
-So this is my second Rails project.  I am building a new site for a [local Elizabeth plumber](www.elizabethdrainservice.com) in NJ and I hope that I will be able to build a special site utilizing Ruby on Rails. 
+So this is my second Rails project.  I am building a new site for a [local Elizabeth plumber](http://www.elizabethdrainservice.com) in NJ and I hope that I will be able to build a special site utilizing Ruby on Rails. 
 
 So far, my experience with the programming language as my experience working with plumbers that are local to me.  I know most of the plumbers in Elizabeth, and that includes other in Hudson County. 
 
